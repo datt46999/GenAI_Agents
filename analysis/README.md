@@ -44,3 +44,19 @@ Workflow Graph
 
 
 ![alt text](weather_emergency/graph.png)
+
+
+
+# Building a Memory-enhanced with email agent 
+
+Build advanced AI agent with three types memory. Create email assistant that can remenber important fact, learn,from part examples, and improved its behavious base on feedback.
+
+
+
+## Key momory types:
++ Semantic memory: store fact and knowledge about contact, preference and context
++ Episodic memory: Remember specific past interacions and example
++ Procedural momory:Learn and improve behavior patterns over time.
+
+
+Email agent that can: triagel emails(classify incoming email as 'ignore','notify', 'respond'), darf responses, Learn from feelback
